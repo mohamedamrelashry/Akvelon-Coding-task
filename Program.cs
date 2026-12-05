@@ -5,8 +5,6 @@ using System.Text;
 
 namespace Akvelon_Coding_task
 {
-
-
     internal class Program
     {
         static void Main(string[] args)
@@ -24,6 +22,8 @@ namespace Akvelon_Coding_task
             Console.WriteLine("Buzz count: " + result.buzzCount);
             Console.WriteLine("FizzBuzz count: " + result.fizzBuzzCount);
             Console.WriteLine("Total count: " + result.totalCount);
+            ///
+            FizzBuzzDetectorTests.RunAllTests();
             Console.ReadKey();
 
         }
